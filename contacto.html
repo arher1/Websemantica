@@ -1,0 +1,56 @@
+<!--
+Autor: Aritz Hernando Fernandez
+Asignatura: LMGSI
+Unidad: UD02
+Tarea: Tarea evaluativa 2 - Sitio Web
+Fecha: 24-10-2025
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Recetas Saludables</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<!-- Header contacto -->
+<header>
+  <h1>Contáctanos</h1>
+</header>
+
+<!-- Navegación -->
+<nav>
+  <a href="index.html">Inicio</a>
+  <a href="noticias.html">Noticias</a>
+  <a href="recetas.html">Recetas</a>
+  <a href="contacto.html">Contacto</a>
+</nav>
+
+<!-- Formulario contacto -->
+<main>
+  <section class="contacto">
+    <h2>Envíanos tu mensaje</h2>
+    <form action="mailto:recetasaludables@email.com" method="post" enctype="text/plain">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="email">Correo electrónico:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer>
+  <p>&copy; 2025 Recetas Saludables</p>
+</footer>
+
+</body>
+</html>
